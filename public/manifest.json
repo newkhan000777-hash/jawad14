@@ -1,0 +1,17 @@
+{
+  "name": "JAWAD14 — Class 6 Study Hero",
+  "short_name": "JAWAD14",
+  "description": "Class 6 Computer, English & Math Interactive Study Game for Islamabad Model School (NBF)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0f9ff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
